@@ -111,7 +111,7 @@ softSkillsDesenvolvidas: [
         ]
       },
       {
-        imagem: `${process.env.PUBLIC_URL}/img/imagem api.png`,
+        imagem: `${process.env.PUBLIC_URL}/img/tecSys.png`,
         titulo: 'Planejamento de Infraestrutura de RF – 5° Semestre 2026-2',
         descricao: 'Projeto desenvolvido em parceria com a Tecsys para planejar a infraestrutura de radiofrequência (RF) em redes elétricas. A aplicação multiplataforma consome dados georreferenciados de ativos (BDGD da ANEEL) e parâmetros técnicos para posicionar gateways estrategicamente, estimar cobertura e comparar múltiplos cenários.',
         cargo: 'Fullstack',
