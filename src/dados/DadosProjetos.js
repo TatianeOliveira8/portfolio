@@ -109,5 +109,22 @@ softSkillsDesenvolvidas: [
           'Adaptabilidade: Transição suave entre times no meio do projeto, adequando-me rapidamente às demandas pendentes a partir da terceira sprint.',
           'Responsabilidade: Fiquei responsável pela camada de produção e monitoramento, assegurando a estabilidade da aplicação após o deploy.'
         ]
+      },
+      {
+        imagem: `${process.env.PUBLIC_URL}/img/imagem api.png`,
+        titulo: 'Planejamento de Infraestrutura de RF – 5° Semestre 2026-2',
+        descricao: 'Projeto desenvolvido em parceria com a Tecsys para planejar a infraestrutura de radiofrequência (RF) em redes elétricas. A aplicação multiplataforma consome dados georreferenciados de ativos (BDGD da ANEEL) e parâmetros técnicos para posicionar gateways estrategicamente, estimar cobertura e comparar múltiplos cenários.',
+        cargo: 'Fullstack',
+        tecnologias: ['Flutter', 'Dart', 'Java', 'Spring Boot', 'PostgreSQL', 'Docker', 'Git', 'Jira', 'Figma'],
+        linkDiretorio: 'https://github.com/GeneSys-fatec/API-5DSM',
+        contribuicoesPessoais: [
+          'No front-end com Flutter, desenvolvi a tela de cadastro e a tela de perfil do usuário com validações e testes de widget.',
+          'Implementei a tela de formulário de configuração dos cenários, indicadores visuais de progresso, tratamento de estados de erro e conclusão, e trava de reenvio para importação de BDGD e execução.',
+          'Construí a tela de listagem e comparação de cenários salvos filtrados por região.',
+          'No back-end em Java/Spring Boot, desenvolvi o endpoint completo de delimitação de área de busca geográfica por ponto central e raio.',
+          'Tratei e integrei a API externa de distribuidoras da ANEEL, desenvolvendo fallback local e testes automatizados.'
+        ],
+        hardSkillsDesenvolvidas: [],
+        softSkillsDesenvolvidas: []
       }
     ];
